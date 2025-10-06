@@ -1,0 +1,42 @@
+{% extends "blog/base.html" %}
+
+{% block title %}Контакты - Мой Блог{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <h1>Свяжитесь с нами</h1>
+        
+        <div class="card">
+            <div class="card-body">
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Ваше имя</label>
+                        <input type="text" class="form-control" id="name">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Сообщение</label>
+                        <textarea class="form-control" id="message" rows="5"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="mt-4">
+            <h5>Другие способы связи:</h5>
+            <ul>
+                <li>📧 Email: example@blog.com</li>
+                <li>📱 Телефон: +7 (999) 123-45-67</li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}
